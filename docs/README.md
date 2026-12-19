@@ -102,7 +102,7 @@ Diese Dokumentation beschreibt alle Anforderungen, Konzepte und Entscheidungen f
 
 Die ursprüngliche, monolithische `claude.md` wurde aufgeteilt für bessere Wartbarkeit und Übersichtlichkeit.
 
-**Original:** `../claude.md` (15.358 Zeilen, 572 KB)
+**Original:** [`archive/claude-md-original.md`](archive/claude-md-original.md) (15.358 Zeilen, 572 KB)
 
 ---
 

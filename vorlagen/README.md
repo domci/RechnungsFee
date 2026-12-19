@@ -83,7 +83,7 @@ Diese Dateien dienen als:
 - **Beispiele** für die Dokumentation
 
 ### Für Dokumentation:
-Die Dateien werden in `claude.md` und anderen Dokumenten referenziert, z.B.:
+Die Dateien werden in der alten `claude.md` (jetzt `docs/archive/claude-md-original.md`) und anderen Dokumenten referenziert, z.B.:
 - "Siehe `vorlagen/datev/datev-export.csv` für DATEV-Format"
 - "Beispiel-Kassenbuch: `vorlagen/kassenbuch/kassenbuchfelder.csv`"
 
@@ -111,6 +111,6 @@ with open('vorlagen/datev/datev-export.csv') as f:
 ## 📚 Weiterführende Dokumentation
 
 Detaillierte Informationen zu den Formaten und ihrer Verwendung:
-- [claude.md](../claude.md) - Vollständige Anforderungsdokumentation
+- [claude.md (Archiv)](../docs/archive/claude-md-original.md) - Vollständige Anforderungsdokumentation
 - [projekt.md](../projekt.md) - Projektplan und Roadmap
 - [fragen.md](../fragen.md) - Offene Fragen zur Anforderungsanalyse
