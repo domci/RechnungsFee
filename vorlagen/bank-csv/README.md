@@ -444,4 +444,4 @@ def test_sparkasse_import():
 - [TEMPLATE.md](TEMPLATE.md) - Anonymisierungs-Vorlage
 - [Issue Template](../../.github/ISSUE_TEMPLATE/bank-csv-format.md) - Bank-CSV einreichen
 - [CONTRIBUTING.md](../../CONTRIBUTING.md) - Contribution Guidelines
-- [claude.md](../../claude.md) - Kategorie 5: Bank-Integration (Details)
+- [claude.md (Archiv)](../../docs/archive/claude-md-original.md) - Kategorie 5: Bank-Integration (Details)
